@@ -59,5 +59,5 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
 
 
-This commit is just for reset practice.
-Practising Git revert!
+Learning Git with my Jutte project!
+Git is fun - MASTER version!
