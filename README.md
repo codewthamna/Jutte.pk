@@ -61,4 +61,4 @@ The Laravel framework is open-sourced software licensed under the [MIT license](
 
 Learning Git with my Jutte project!
 Git is fun - MASTER version!
-Testing temporary storage.
+Testing temporary storage.Reset experiment 
